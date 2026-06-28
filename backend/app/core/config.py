@@ -23,6 +23,7 @@ class Settings:
     app_env: str = os.getenv("APP_ENV", "development")
     api_prefix: str = os.getenv("API_PREFIX", "/api/v1")
     frontend_origin: str = os.getenv("FRONTEND_ORIGIN", "http://127.0.0.1:5173")
+    frontend_origins: str = os.getenv("FRONTEND_ORIGINS", "")
     data_dir: Path = Path(os.getenv("DATA_DIR", "./runtime")).resolve()
     database_path: Path = Path(os.getenv("DATABASE_PATH", "./runtime/tracerag.db")).resolve()
     chroma_path: Path = Path(os.getenv("CHROMA_PATH", "./runtime/chroma")).resolve()
@@ -53,6 +54,22 @@ class Settings:
     @property
     def artifacts_dir(self) -> Path:
         return self.data_dir / "artifacts"
+
+    @property
+    def allowed_origins(self) -> list[str]:
+        configured = [
+            origin.strip()
+            for origin in self.frontend_origins.split(",")
+            if origin.strip()
+        ]
+        return list(
+            {
+                *configured,
+                self.frontend_origin,
+                "http://localhost:5173",
+                "http://127.0.0.1:5173",
+            }
+        )
 
     def ensure_directories(self) -> None:
         for path in (

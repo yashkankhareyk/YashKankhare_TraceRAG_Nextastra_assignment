@@ -12,31 +12,33 @@
       ]
     },
     {
-      "path": "samples/quarterly-metrics.csv",
-      "kind": "structured_csv",
-      "synthetic": true,
-      "expected_facts": [
-        "Citation precision is 0.96 in 2026-Q2.",
-        "OCR accuracy is 0.93 in 2026-Q2."
-      ]
-    },
-    {
-      "path": "samples/project-risk-register.pdf",
+      "path": "samples/budget_speech.pdf",
       "kind": "native_pdf",
-      "synthetic": true,
+      "synthetic": false,
+      "redistribution_status": "user_must_confirm",
       "expected_facts": [
-        "R-01 is free model rate limiting.",
-        "The highest residual risk is free-provider availability."
+        "The document is the Government of India Budget 2025-2026 speech.",
+        "The speech is attributed to Finance Minister Nirmala Sitharaman."
       ]
     },
     {
-      "path": "samples/scanned-maintenance-note.pdf",
-      "kind": "scanned_pdf_without_text_layer",
-      "synthetic": true,
+      "path": "samples/Scanned_doc.pdf",
+      "kind": "scanned_or_mixed_pdf",
+      "synthetic": false,
+      "redistribution_status": "user_must_confirm",
       "expected_facts": [
-        "The equipment is Scanner XR-17.",
-        "The next review is 15 July 2026.",
-        "OCR accuracy exceeded 97 percent."
+        "The document contains seven pages.",
+        "The system should use OCR or vision when native text is insufficient."
+      ]
+    },
+    {
+      "path": "samples/rag_agent.jpg",
+      "kind": "image_diagram",
+      "synthetic": false,
+      "redistribution_status": "user_must_confirm",
+      "expected_facts": [
+        "The diagram compares traditional RAG and agentic RAG.",
+        "Agentic RAG can use vector databases, tools, APIs, and the internet."
       ]
     },
     {
@@ -56,4 +58,3 @@
     }
   ]
 }
-

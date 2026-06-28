@@ -1,3 +1,13 @@
+---
+title: TraceRAG Backend
+emoji: 🔎
+colorFrom: green
+colorTo: blue
+sdk: docker
+app_port: 7860
+suggested_hardware: cpu-basic
+---
+
 # TraceRAG Studio
 
 TraceRAG Studio is a compact multimodal Retrieval-Augmented Generation application. It ingests documents, scans, images, and spreadsheets; retrieves page-aware evidence from Chroma; optionally adds current web evidence; produces server-validated citations; and generates versioned files.
@@ -42,6 +52,7 @@ Do not upload confidential data to a free hosted provider. During ingestion, Tra
 - Dependencies: `requirements.txt` and `frontend/pnpm-lock.yaml`
 
 See `docs/DELIVERABLES_CHECKLIST.md` for the requirement-by-requirement mapping.
+Deployment commands are in `docs/DEPLOYMENT.md`.
 
 ## Prerequisites
 

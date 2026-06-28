@@ -1,14 +1,18 @@
 # Sample and evaluation data
 
-The committed submission dataset is defined in `manifest.json`. Its five synthetic files cover:
+The committed submission dataset is defined in `manifest.json`. It covers:
 
 - unstructured Markdown;
-- structured CSV;
 - native-text PDF;
-- scanned PDF without a text layer;
-- standalone visual diagram.
+- scanned or mixed PDF;
+- standalone visual diagrams;
+- structured JSONL evaluation records.
 
-Synthetic files listed in the manifest are released under CC0-1.0 and contain no confidential or personal information. Rebuild the binary samples with:
+Files marked `synthetic: true` are released under CC0-1.0. Files marked
+`redistribution_status: user_must_confirm` were supplied by the user and should
+be committed publicly only when their redistribution rights are confirmed.
+
+Rebuild the project-generated visual samples with:
 
 ```powershell
 .\.venv\Scripts\python.exe .\scripts\build_sample_dataset.py

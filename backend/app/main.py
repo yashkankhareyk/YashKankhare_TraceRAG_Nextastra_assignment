@@ -32,13 +32,7 @@ app = FastAPI(
 )
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=list(
-        {
-            settings.frontend_origin,
-            "http://localhost:5173",
-            "http://127.0.0.1:5173",
-        }
-    ),
+    allow_origins=settings.allowed_origins,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -58,6 +52,16 @@ async def request_id_middleware(request: Request, call_next):
 @app.get("/health/live", tags=["health"])
 def liveness() -> dict[str, str]:
     return {"status": "ok"}
+
+
+@app.get("/", tags=["metadata"])
+def root() -> dict[str, str]:
+    return {
+        "name": settings.app_name,
+        "status": "running",
+        "health": "/health/ready",
+        "docs": "/docs",
+    }
 
 
 @app.get("/health/ready", tags=["health"])
