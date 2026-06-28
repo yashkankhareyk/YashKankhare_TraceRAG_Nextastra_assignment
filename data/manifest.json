@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "license": "CC0-1.0 for synthetic files created by this project",
+  "files": [
+    {
+      "path": "samples/company-overview.md",
+      "kind": "unstructured_text",
+      "synthetic": true,
+      "expected_facts": [
+        "The manual review reduction target is 40 percent.",
+        "The pilot review is scheduled for July 2026."
+      ]
+    },
+    {
+      "path": "samples/quarterly-metrics.csv",
+      "kind": "structured_csv",
+      "synthetic": true,
+      "expected_facts": [
+        "Citation precision is 0.96 in 2026-Q2.",
+        "OCR accuracy is 0.93 in 2026-Q2."
+      ]
+    },
+    {
+      "path": "samples/project-risk-register.pdf",
+      "kind": "native_pdf",
+      "synthetic": true,
+      "expected_facts": [
+        "R-01 is free model rate limiting.",
+        "The highest residual risk is free-provider availability."
+      ]
+    },
+    {
+      "path": "samples/scanned-maintenance-note.pdf",
+      "kind": "scanned_pdf_without_text_layer",
+      "synthetic": true,
+      "expected_facts": [
+        "The equipment is Scanner XR-17.",
+        "The next review is 15 July 2026.",
+        "OCR accuracy exceeded 97 percent."
+      ]
+    },
+    {
+      "path": "samples/citation-validation-flow.png",
+      "kind": "image_diagram",
+      "synthetic": true,
+      "expected_facts": [
+        "Fabricated evidence IDs never reach the user interface.",
+        "The flow is retrieve, generate, validate, display."
+      ]
+    }
+  ],
+  "excluded_optional_files": [
+    {
+      "path": "samples/React Interview Q&A.pdf",
+      "reason": "User-provided file; include in a public repository only if redistribution rights are confirmed."
+    }
+  ]
+}
+

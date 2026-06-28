@@ -1,0 +1,21 @@
+{"id":"q01","question":"What reduction in manual review time is targeted?","expected_sources":["company-overview.md"],"modality":"text","requires_web":false}
+{"id":"q02","question":"What are the three primary project risks?","expected_sources":["company-overview.md"],"modality":"text","requires_web":false}
+{"id":"q03","question":"Which quarter had better citation precision?","expected_sources":["quarterly-metrics.csv"],"modality":"table","requires_web":false}
+{"id":"q04","question":"How much did median processing time improve from Q1 to Q2?","expected_sources":["quarterly-metrics.csv"],"modality":"table","requires_web":false}
+{"id":"q05","question":"Why is SQLite used separately from Chroma?","expected_sources":["company-overview.md"],"modality":"text","requires_web":false}
+{"id":"q06","question":"When is the pilot review scheduled?","expected_sources":["company-overview.md"],"modality":"text","requires_web":false}
+{"id":"q07","question":"What was OCR accuracy in Q2?","expected_sources":["quarterly-metrics.csv"],"modality":"table","requires_web":false}
+{"id":"q08","question":"What is the latest stable FastAPI release?","expected_sources":[],"modality":"web","requires_web":true}
+{"id":"q09","question":"Compare the project risks with current guidance for hosted AI privacy.","expected_sources":["company-overview.md"],"modality":"hybrid","requires_web":true}
+{"id":"q10","question":"Which architecture component can be rebuilt?","expected_sources":["company-overview.md"],"modality":"text","requires_web":false}
+{"id":"q11","question":"Which risk has the highest residual concern?","expected_sources":["project-risk-register.pdf"],"modality":"native_pdf","requires_web":false}
+{"id":"q12","question":"Who owns the risk of fabricated citations?","expected_sources":["project-risk-register.pdf"],"modality":"table","requires_web":false}
+{"id":"q13","question":"What equipment was serviced?","expected_sources":["scanned-maintenance-note.pdf"],"modality":"ocr","requires_web":false}
+{"id":"q14","question":"When is the next scanner review?","expected_sources":["scanned-maintenance-note.pdf"],"modality":"ocr","requires_web":false}
+{"id":"q15","question":"What corrective action was taken on the scanner?","expected_sources":["scanned-maintenance-note.pdf"],"modality":"ocr","requires_web":false}
+{"id":"q16","question":"What are the four stages in the citation validation flow?","expected_sources":["citation-validation-flow.png"],"modality":"image","requires_web":false}
+{"id":"q17","question":"What happens to fabricated evidence IDs?","expected_sources":["citation-validation-flow.png"],"modality":"image","requires_web":false}
+{"id":"q18","question":"Compare the scan-quality mitigation with the maintenance note result.","expected_sources":["project-risk-register.pdf","scanned-maintenance-note.pdf"],"modality":"multisource","requires_web":false}
+{"id":"q19","question":"Compare Q2 citation precision with the citation validation control.","expected_sources":["quarterly-metrics.csv","citation-validation-flow.png"],"modality":"multimodal","requires_web":false}
+{"id":"q20","question":"What are the latest official recommendations for evaluating RAG citations?","expected_sources":[],"modality":"web","requires_web":true}
+

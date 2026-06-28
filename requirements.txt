@@ -1,0 +1,36 @@
+# Backend API
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.34,<1.0
+python-multipart>=0.0.20,<1.0
+pydantic>=2.10,<3.0
+pydantic-settings>=2.7,<3.0
+
+# RAG orchestration
+langgraph>=1.0,<2.0
+
+# Retrieval
+chromadb>=1.0,<2.0
+fastembed>=0.5,<1.0
+
+# File extraction and generation
+pymupdf>=1.25,<2.0
+python-docx>=1.1,<2.0
+openpyxl>=3.1,<4.0
+pillow>=11.0,<13.0
+pytesseract>=0.3.13,<1.0
+reportlab>=4.2,<5.0
+
+# Web
+ddgs>=9.0,<10.0
+httpx>=0.28,<1.0
+
+# Utilities
+orjson>=3.10,<4.0
+python-dotenv>=1.0,<2.0
+
+# Quality and tests
+pytest>=8.3,<10.0
+pytest-asyncio>=0.25,<2.0
+pytest-cov>=6.0,<8.0
+ruff>=0.9,<1.0
+mypy>=1.14,<2.0

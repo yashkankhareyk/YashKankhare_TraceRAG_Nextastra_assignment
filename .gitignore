@@ -1,0 +1,63 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+
+# Codex, agent, and local QA metadata
+.agents/
+.agent/
+.codex/
+.qa/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# JavaScript and package-manager caches
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.pnpm-store/
+npm-debug.log*
+pnpm-debug.log*
+
+# Runtime databases, uploads, generated files, and caches
+runtime/
+tmp/
+.chroma/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.log
+
+# Model caches and large weights
+.cache/
+huggingface/
+*.safetensors
+*.gguf
+*.onnx
+*.bin
+
+# IDE and operating-system files
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Private or redistribution-unclear source documents
+Assignment-RAG-source.docx
+data/samples/React Interview Q&A.pdf

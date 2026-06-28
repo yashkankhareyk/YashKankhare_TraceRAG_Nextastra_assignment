@@ -1,0 +1,2 @@
+"""Versioned artifact generation."""
+

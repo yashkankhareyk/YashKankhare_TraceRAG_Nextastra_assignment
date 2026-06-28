@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "role": "primary_multimodal_llm",
+      "provider": "openrouter",
+      "model_id": "google/gemma-4-31b-it:free",
+      "license": "Apache-2.0 model weights; OpenRouter service terms apply",
+      "local_weights_required": false,
+      "capabilities": ["text", "image", "ocr", "document_understanding", "function_calling"],
+      "notes": "Hosted because the target laptop has 8 GB RAM and 4 GB VRAM. Free-provider availability is not guaranteed."
+    },
+    {
+      "role": "embedding",
+      "provider": "huggingface",
+      "model_id": "BAAI/bge-small-en-v1.5",
+      "revision": "main",
+      "license": "MIT",
+      "local_weights_required": true,
+      "parameters": 33400000,
+      "download": "Automatically downloaded by FastEmbed on first use."
+    },
+    {
+      "role": "hosted_fallback",
+      "provider": "openrouter",
+      "model_id": "openrouter/free",
+      "license": "Varies by routed model",
+      "local_weights_required": false,
+      "notes": "The router selects an available free model that supports requested capabilities."
+    }
+  ],
+  "training": {
+    "performed": false,
+    "reason": "The assignment is solved through retrieval, multimodal extraction, orchestration, and grounding. Fine-tuning would add risk without addressing the central requirements."
+  }
+}
