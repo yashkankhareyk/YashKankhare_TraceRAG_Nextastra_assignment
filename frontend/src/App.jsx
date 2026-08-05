@@ -342,7 +342,9 @@ export default function App() {
     return () => clearInterval(timer);
   }, [documents, collection]);
 
-  useEffect(() => endRef.current?.scrollIntoView({ behavior: "smooth" }), [messages, busy]);
+  useEffect(() => {
+    endRef.current?.scrollIntoView({ behavior: "smooth" });
+  }, [messages, busy]);
 
   const handleUpload = async (files) => {
     if (!files.length || !collection) return;
